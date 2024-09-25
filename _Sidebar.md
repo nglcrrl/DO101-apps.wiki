@@ -2,17 +2,15 @@
 
 # Architecture
 
-- [[CEH General Architecture]]
-- [[Data Architecture]]
-- [[Batch Data Architecture]]
-- [[NRT Architecture]]
-
 # Vertical Stacks
 
 ## Enode
 
 ## Enerclic
-- [[SSOC Enerclic API integration]]
+- API
+    - [[SSOC Enerclic API integration]]
+- IoT
+- Analytics
 
 ## ESIOS
 
